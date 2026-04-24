@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shahid Bugti — Portfolio</title>
+  <meta name="description" content="Portfolio of Shahid Bugti — Frontend Developer specializing in React, JavaScript, and Tailwind CSS." />
+  <meta name="theme-color" content="#0ea5e9" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+  <header>
+    <nav class="nav" aria-label="Primary">
+      <div class="logo">
+        <div class="logo-badge">SB</div>
+        <span>Shahid Bugti</span>
+      </div>
+      <button class="menu-toggle" aria-label="Toggle menu">☰ Menu</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+        <a href="https://www.linkedin.com/in/shahidbugti/" target="_blank">LinkedIn ↗</a>
+        <a href="https://github.com/Shahidbugti" target="_blank">GitHub ↗</a>
+        <button class="theme-toggle" id="themeToggle">🌗 Theme</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-content reveal">
+      <span class="kicker">Frontend Developer • React • JavaScript</span>
+      <h1>Hi, I’m Shahid — <span class="gradient-text">I craft clean code & seamless experiences.</span></h1>
+      <p class="lead">Passionate Frontend Developer currently rebuilding my coding journey—one project, one commit at a time. Explore my work below.</p>
+      <div class="cta">
+        <a class="btn" href="#projects">View Projects</a>
+        <a class="btn secondary" href="#contact">Contact Me</a>
+      </div>
+      <div class="socials">
+        <a class="chip" href="https://www.linkedin.com/in/shahidbugti/" target="_blank">🔗 LinkedIn</a>
+        <a class="chip" href="https://github.com/Shahidbugti" target="_blank">💻 GitHub</a>
+      </div>
+    </div>
+    <div class="hero-blob reveal"></div>
+  </section>
+
+<!-- Projects -->
+<section id="projects">
+  <span class="kicker">Projects</span>
+  <h2>Things I’ve built</h2>
+  <div class="grid">
+    
+    <!-- Beatmaker -->
+    <article class="card reveal">
+      <div class="thumb">
+        <svg width="80" height="80" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="body">
+        <h3>Beatmaker</h3>
+        <p class="meta">JavaScript • Web Audio</p>
+        <p>A fun drum machine app built with JavaScript that lets you compose beats in the browser.</p>
+      </div>
+      <div class="actions">
+        <a href="https://shahidbugti.github.io/JavaScript/Projects-javaScript/BeatMaker.html" target="_blank" rel="noopener">Live Demo ↗</a>
+        <a href="https://github.com/Shahidbugti/JavaScript/tree/master/Beatmaker" target="_blank" rel="noopener">Code ↗</a>
+      </div>
+    </article>
+
+    <!-- Color Maker -->
+    <article class="card reveal">
+      <div class="thumb">
+        <svg width="80" height="80" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/>
+          <path d="M12 7v10M7 12h10" stroke="currentColor" stroke-width="2"/>
+        </svg>
+      </div>
+      <div class="body">
+        <h3>Color Maker</h3>
+        <p class="meta">JavaScript • DOM Manipulation</p>
+        <p>An interactive tool to generate and explore colors dynamically with JavaScript.</p>
+      </div>
+      <div class="actions">
+        <a href="https://github.com/Shahidbugti/JavaScript/tree/master/ColorMaker" target="_blank" rel="noopener">Code ↗</a>
+      </div>
+    </article>
+
+    <!-- Dummy Portfolio -->
+    <article class="card reveal">
+      <div class="thumb">
+        <svg width="86" height="86" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 7h16v10H4z" stroke="currentColor" stroke-width="2"/>
+          <path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="2"/>
+        </svg>
+      </div>
+      <div class="body">
+        <h3>Dummy Portfolio</h3>
+        <p class="meta">HTML • CSS • JS</p>
+        <p>A simple portfolio website prototype showcasing layout and styling experiments.</p>
+      </div>
+      <div class="actions">
+        <a href="https://shahidbugti.github.io/Portfolio/styles/index.html" target="_blank" rel="noopener">Live Demo ↗</a>
+        <a href="https://github.com/Shahidbugti/Portfolio/tree/master/styles" target="_blank" rel="noopener">Code ↗</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+  <!-- Skills -->
+  <section id="skills">
+    <span class="kicker">Skills</span>
+    <h2>Tech Stack</h2>
+    <div class="skills">
+      <div class="skill reveal"><strong>JavaScript (ES6+)</strong><div class="bar"><span style="width:85%"></span></div></div>
+      <div class="skill reveal"><strong>React</strong><div class="bar"><span style="width:80%"></span></div></div>
+      <div class="skill reveal"><strong>Tailwind CSS</strong><div class="bar"><span style="width:90%"></span></div></div>
+      <div class="skill reveal"><strong>Git & GitHub</strong><div class="bar"><span style="width:85%"></span></div></div>
+      <div class="skill reveal"><strong>REST APIs</strong><div class="bar"><span style="width:75%"></span></div></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <span class="kicker">Contact</span>
+    <h2>Let’s work together</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your name" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <textarea id="message" rows="5" placeholder="Message"></textarea>
+      <button class="btn" type="submit">Send</button>
+      <span id="formStatus"></span>
+    </form>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Shahid Bugti • Built with HTML, CSS & JS
+  </footer>
+
+  <!-- Scripts -->
+  <script src="portfolio.js"></script>
+</body>
+</html>
